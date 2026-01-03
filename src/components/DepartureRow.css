@@ -1,0 +1,127 @@
+.departure-row {
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+    background-color: var(--card-bg);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    transition: background-color 0.2s;
+}
+
+.departure-row:first-child {
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}
+
+.departure-row:last-child {
+    border-bottom-left-radius: 0.5rem;
+    border-bottom-right-radius: 0.5rem;
+    border-bottom: none;
+}
+
+.departure-row:hover {
+    background-color: #2a3855;
+}
+
+.departure-row.cancelled {
+    opacity: 0.6;
+    text-decoration: line-through;
+}
+
+.departure-time {
+    display: flex;
+    flex-direction: column;
+    min-width: 80px;
+    font-family: 'JetBrains Mono', monospace;
+    /* Monospace for alignment */
+}
+
+.actual-time {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-primary);
+}
+
+.sched-time {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    text-decoration: line-through;
+}
+
+.departure-info {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-left: 1rem;
+}
+
+.train-line {
+    background-color: var(--accent-color);
+    color: white;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    min-width: 40px;
+    text-align: center;
+}
+
+.destination {
+    font-size: 1.1rem;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.departure-status {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-width: 100px;
+    justify-content: flex-end;
+}
+
+.delay-badge {
+    color: var(--delay-color);
+    font-weight: bold;
+    animation: pulse 2s infinite;
+}
+
+.platform-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.platform-info .label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+}
+
+.platform-info .value {
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.status-cancelled {
+    color: var(--delay-color);
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.6;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
